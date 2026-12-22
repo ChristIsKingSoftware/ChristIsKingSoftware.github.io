@@ -8,7 +8,7 @@ Small, fair mobile games. No energy timers, no pay-to-win.
 
 ## Games
 
-- **Scraplings** — a salvage roguelite for Android. [Privacy policy](scraplings/privacy-policy/)
+- **Scraplings** — a salvage roguelite for Android. [Privacy policy](scraplings/privacy-policy/) · [Press kit](scraplings/press/)
 
 ## Tools
 
